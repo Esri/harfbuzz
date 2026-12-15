@@ -1,0 +1,424 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|ARM64">
+      <Configuration>Debug</Configuration>
+      <Platform>ARM64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|ARM64">
+      <Configuration>Release</Configuration>
+      <Platform>ARM64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Test|ARM64">
+      <Configuration>Test</Configuration>
+      <Platform>ARM64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Test|x64">
+      <Configuration>Test</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <ProjectGuid>{4040B363-7AA3-415D-9E58-E0E0A74C2740}</ProjectGuid>
+    <UseNativeEnvironment>true</UseNativeEnvironment>
+    <DefaultLanguage>en-US</DefaultLanguage>
+    <RootNamespace>harfbuzz</RootNamespace>
+    <Keyword>Win32Proj</Keyword>
+    <MinimumVisualStudioVersion>14.0</MinimumVisualStudioVersion>
+    <WindowsTargetPlatformVersion>10.0.19041.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|ARM64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|ARM64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Test|ARM64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Test|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|ARM64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|ARM64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Test|ARM64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Test|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.30319.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|ARM64'">..\..\output\windows_arm64_debug\staticlib\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|ARM64'">..\..\output\intermediate\3rdparty\harfbuzz\windows_arm64_debug\ARM64\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|ARM64'">harfbuzz</TargetName>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">..\..\output\windows_x64_debug\staticlib\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">..\..\output\intermediate\3rdparty\harfbuzz\windows_x64_debug\x64\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">harfbuzz</TargetName>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|ARM64'">..\..\output\windows_arm64_release\staticlib\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|ARM64'">..\..\output\intermediate\3rdparty\harfbuzz\windows_arm64_release\ARM64\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|ARM64'">harfbuzz</TargetName>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">..\..\output\windows_x64_release\staticlib\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">..\..\output\intermediate\3rdparty\harfbuzz\windows_x64_release\x64\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">harfbuzz</TargetName>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Test|ARM64'">..\..\output\windows_arm64_test\staticlib\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Test|ARM64'">..\..\output\intermediate\3rdparty\harfbuzz\windows_arm64_test\ARM64\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Test|ARM64'">harfbuzz</TargetName>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Test|x64'">..\..\output\windows_x64_test\staticlib\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Test|x64'">..\..\output\intermediate\3rdparty\harfbuzz\windows_x64_test\x64\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Test|x64'">harfbuzz</TargetName>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|ARM64'">
+    <ClCompile>
+      <AdditionalOptions>/std:c++20 /MP /Zc:rvalueCast /Zc:strictStrings /bigobj %(AdditionalOptions)</AdditionalOptions>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RTC;RTC_WINDOWS_FAMILY;RTC_WINDOWS_DESKTOP;_LIB;WIN32;_WINDOWS;WINDOWS;_UNICODE;UNICODE;NOMINMAX;_USE_MATH_DEFINES;WIN32_LEAN_AND_MEAN;WINVER=0x0A00;_WIN32_WINNT=0x0A00;NTDDI_VERSION=0x0A000000;CPPREST_FORCE_PPLX;_PPLTASK_ASYNC_LOGGING=0;_CRT_NONSTDC_NO_DEPRECATE;_CRT_SECURE_NO_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX20_DEPRECATION_WARNINGS;_SILENCE_ALL_MS_EXT_DEPRECATION_WARNINGS;RTC_ARM64;_DEBUG;DEBUG;_ITERATOR_DEBUG_LEVEL=1;HAVE_OT;HAVE_UCDN;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeader></PrecompiledHeader>
+      <AdditionalUsingDirectories>$(WindowsSDK_MetadataPath);$(AdditionalUsingDirectories)</AdditionalUsingDirectories>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ProgramDataBaseFileName>$(OutDir)harfbuzz.pdb</ProgramDataBaseFileName>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>RTC;RTC_WINDOWS_FAMILY;RTC_WINDOWS_DESKTOP;_LIB;WIN32;_WINDOWS;WINDOWS;_UNICODE;UNICODE;NOMINMAX;_USE_MATH_DEFINES;WIN32_LEAN_AND_MEAN;WINVER=0x0A00;_WIN32_WINNT=0x0A00;NTDDI_VERSION=0x0A000000;CPPREST_FORCE_PPLX;_PPLTASK_ASYNC_LOGGING=0;_CRT_NONSTDC_NO_DEPRECATE;_CRT_SECURE_NO_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX20_DEPRECATION_WARNINGS;_SILENCE_ALL_MS_EXT_DEPRECATION_WARNINGS;RTC_ARM64;_DEBUG;DEBUG;_ITERATOR_DEBUG_LEVEL=1;HAVE_OT;HAVE_UCDN;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Lib>
+      <OutputFile>$(OutDir)harfbuzz.lib</OutputFile>
+      <TargetMachine>MachineARM64</TargetMachine>
+    </Lib>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation Condition="'$(GenerateDebugInformation)'!=''">$(GenerateDebugInformation)</GenerateDebugInformation>
+      <ProgramDatabaseFile>$(OutDir)harfbuzz_link.pdb</ProgramDatabaseFile>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalOptions>/std:c++20 /MP /Zc:rvalueCast /Zc:strictStrings /bigobj %(AdditionalOptions)</AdditionalOptions>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RTC;RTC_WINDOWS_FAMILY;RTC_WINDOWS_DESKTOP;_LIB;WIN32;_WINDOWS;WINDOWS;_UNICODE;UNICODE;NOMINMAX;_USE_MATH_DEFINES;WIN32_LEAN_AND_MEAN;WINVER=0x0A00;_WIN32_WINNT=0x0A00;NTDDI_VERSION=0x0A000000;CPPREST_FORCE_PPLX;_PPLTASK_ASYNC_LOGGING=0;_CRT_NONSTDC_NO_DEPRECATE;_CRT_SECURE_NO_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX20_DEPRECATION_WARNINGS;_SILENCE_ALL_MS_EXT_DEPRECATION_WARNINGS;RTC_X64;_DEBUG;DEBUG;_ITERATOR_DEBUG_LEVEL=1;HAVE_OT;HAVE_UCDN;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeader></PrecompiledHeader>
+      <AdditionalUsingDirectories>$(WindowsSDK_MetadataPath);$(AdditionalUsingDirectories)</AdditionalUsingDirectories>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ProgramDataBaseFileName>$(OutDir)harfbuzz.pdb</ProgramDataBaseFileName>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>RTC;RTC_WINDOWS_FAMILY;RTC_WINDOWS_DESKTOP;_LIB;WIN32;_WINDOWS;WINDOWS;_UNICODE;UNICODE;NOMINMAX;_USE_MATH_DEFINES;WIN32_LEAN_AND_MEAN;WINVER=0x0A00;_WIN32_WINNT=0x0A00;NTDDI_VERSION=0x0A000000;CPPREST_FORCE_PPLX;_PPLTASK_ASYNC_LOGGING=0;_CRT_NONSTDC_NO_DEPRECATE;_CRT_SECURE_NO_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX20_DEPRECATION_WARNINGS;_SILENCE_ALL_MS_EXT_DEPRECATION_WARNINGS;RTC_X64;_DEBUG;DEBUG;_ITERATOR_DEBUG_LEVEL=1;HAVE_OT;HAVE_UCDN;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Lib>
+      <OutputFile>$(OutDir)harfbuzz.lib</OutputFile>
+      <TargetMachine>MachineX64</TargetMachine>
+    </Lib>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation Condition="'$(GenerateDebugInformation)'!=''">$(GenerateDebugInformation)</GenerateDebugInformation>
+      <ProgramDatabaseFile>$(OutDir)harfbuzz_link.pdb</ProgramDatabaseFile>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|ARM64'">
+    <ClCompile>
+      <AdditionalOptions>/std:c++20 /MP /Zc:rvalueCast /Zc:strictStrings /bigobj /Gw /Gy %(AdditionalOptions)</AdditionalOptions>
+      <Optimization>MaxSpeed</Optimization>
+      <AdditionalIncludeDirectories>src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RTC;RTC_WINDOWS_FAMILY;RTC_WINDOWS_DESKTOP;_LIB;WIN32;_WINDOWS;WINDOWS;_UNICODE;UNICODE;NOMINMAX;_USE_MATH_DEFINES;WIN32_LEAN_AND_MEAN;WINVER=0x0A00;_WIN32_WINNT=0x0A00;NTDDI_VERSION=0x0A000000;CPPREST_FORCE_PPLX;_PPLTASK_ASYNC_LOGGING=0;_CRT_NONSTDC_NO_DEPRECATE;_CRT_SECURE_NO_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX20_DEPRECATION_WARNINGS;_SILENCE_ALL_MS_EXT_DEPRECATION_WARNINGS;RTC_ARM64;NDEBUG;HAVE_OT;HAVE_UCDN;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeader></PrecompiledHeader>
+      <AdditionalUsingDirectories>$(WindowsSDK_MetadataPath);$(AdditionalUsingDirectories)</AdditionalUsingDirectories>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ProgramDataBaseFileName>$(OutDir)harfbuzz.pdb</ProgramDataBaseFileName>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>RTC;RTC_WINDOWS_FAMILY;RTC_WINDOWS_DESKTOP;_LIB;WIN32;_WINDOWS;WINDOWS;_UNICODE;UNICODE;NOMINMAX;_USE_MATH_DEFINES;WIN32_LEAN_AND_MEAN;WINVER=0x0A00;_WIN32_WINNT=0x0A00;NTDDI_VERSION=0x0A000000;CPPREST_FORCE_PPLX;_PPLTASK_ASYNC_LOGGING=0;_CRT_NONSTDC_NO_DEPRECATE;_CRT_SECURE_NO_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX20_DEPRECATION_WARNINGS;_SILENCE_ALL_MS_EXT_DEPRECATION_WARNINGS;RTC_ARM64;NDEBUG;HAVE_OT;HAVE_UCDN;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Lib>
+      <OutputFile>$(OutDir)harfbuzz.lib</OutputFile>
+      <TargetMachine>MachineARM64</TargetMachine>
+    </Lib>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation Condition="'$(GenerateDebugInformation)'!=''">$(GenerateDebugInformation)</GenerateDebugInformation>
+      <ProgramDatabaseFile>$(OutDir)harfbuzz_link.pdb</ProgramDatabaseFile>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalOptions>/std:c++20 /MP /Zc:rvalueCast /Zc:strictStrings /bigobj /Gw /Gy %(AdditionalOptions)</AdditionalOptions>
+      <Optimization>MaxSpeed</Optimization>
+      <AdditionalIncludeDirectories>src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RTC;RTC_WINDOWS_FAMILY;RTC_WINDOWS_DESKTOP;_LIB;WIN32;_WINDOWS;WINDOWS;_UNICODE;UNICODE;NOMINMAX;_USE_MATH_DEFINES;WIN32_LEAN_AND_MEAN;WINVER=0x0A00;_WIN32_WINNT=0x0A00;NTDDI_VERSION=0x0A000000;CPPREST_FORCE_PPLX;_PPLTASK_ASYNC_LOGGING=0;_CRT_NONSTDC_NO_DEPRECATE;_CRT_SECURE_NO_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX20_DEPRECATION_WARNINGS;_SILENCE_ALL_MS_EXT_DEPRECATION_WARNINGS;RTC_X64;NDEBUG;HAVE_OT;HAVE_UCDN;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeader></PrecompiledHeader>
+      <AdditionalUsingDirectories>$(WindowsSDK_MetadataPath);$(AdditionalUsingDirectories)</AdditionalUsingDirectories>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ProgramDataBaseFileName>$(OutDir)harfbuzz.pdb</ProgramDataBaseFileName>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>RTC;RTC_WINDOWS_FAMILY;RTC_WINDOWS_DESKTOP;_LIB;WIN32;_WINDOWS;WINDOWS;_UNICODE;UNICODE;NOMINMAX;_USE_MATH_DEFINES;WIN32_LEAN_AND_MEAN;WINVER=0x0A00;_WIN32_WINNT=0x0A00;NTDDI_VERSION=0x0A000000;CPPREST_FORCE_PPLX;_PPLTASK_ASYNC_LOGGING=0;_CRT_NONSTDC_NO_DEPRECATE;_CRT_SECURE_NO_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX20_DEPRECATION_WARNINGS;_SILENCE_ALL_MS_EXT_DEPRECATION_WARNINGS;RTC_X64;NDEBUG;HAVE_OT;HAVE_UCDN;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Lib>
+      <OutputFile>$(OutDir)harfbuzz.lib</OutputFile>
+      <TargetMachine>MachineX64</TargetMachine>
+    </Lib>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation Condition="'$(GenerateDebugInformation)'!=''">$(GenerateDebugInformation)</GenerateDebugInformation>
+      <ProgramDatabaseFile>$(OutDir)harfbuzz_link.pdb</ProgramDatabaseFile>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Test|ARM64'">
+    <ClCompile>
+      <AdditionalOptions>/std:c++20 /MP /Zc:rvalueCast /Zc:strictStrings /bigobj %(AdditionalOptions)</AdditionalOptions>
+      <Optimization>MaxSpeed</Optimization>
+      <AdditionalIncludeDirectories>src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RTC;RTC_WINDOWS_FAMILY;RTC_WINDOWS_DESKTOP;_LIB;WIN32;_WINDOWS;WINDOWS;_UNICODE;UNICODE;NOMINMAX;_USE_MATH_DEFINES;WIN32_LEAN_AND_MEAN;WINVER=0x0A00;_WIN32_WINNT=0x0A00;NTDDI_VERSION=0x0A000000;CPPREST_FORCE_PPLX;_PPLTASK_ASYNC_LOGGING=0;_CRT_NONSTDC_NO_DEPRECATE;_CRT_SECURE_NO_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX20_DEPRECATION_WARNINGS;_SILENCE_ALL_MS_EXT_DEPRECATION_WARNINGS;RTC_ARM64;NDEBUG;HAVE_OT;HAVE_UCDN;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeader></PrecompiledHeader>
+      <AdditionalUsingDirectories>$(WindowsSDK_MetadataPath);$(AdditionalUsingDirectories)</AdditionalUsingDirectories>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ProgramDataBaseFileName>$(OutDir)harfbuzz.pdb</ProgramDataBaseFileName>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>RTC;RTC_WINDOWS_FAMILY;RTC_WINDOWS_DESKTOP;_LIB;WIN32;_WINDOWS;WINDOWS;_UNICODE;UNICODE;NOMINMAX;_USE_MATH_DEFINES;WIN32_LEAN_AND_MEAN;WINVER=0x0A00;_WIN32_WINNT=0x0A00;NTDDI_VERSION=0x0A000000;CPPREST_FORCE_PPLX;_PPLTASK_ASYNC_LOGGING=0;_CRT_NONSTDC_NO_DEPRECATE;_CRT_SECURE_NO_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX20_DEPRECATION_WARNINGS;_SILENCE_ALL_MS_EXT_DEPRECATION_WARNINGS;RTC_ARM64;NDEBUG;HAVE_OT;HAVE_UCDN;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Lib>
+      <OutputFile>$(OutDir)harfbuzz.lib</OutputFile>
+      <TargetMachine>MachineARM64</TargetMachine>
+    </Lib>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation Condition="'$(GenerateDebugInformation)'!=''">$(GenerateDebugInformation)</GenerateDebugInformation>
+      <ProgramDatabaseFile>$(OutDir)harfbuzz_link.pdb</ProgramDatabaseFile>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Test|x64'">
+    <ClCompile>
+      <AdditionalOptions>/std:c++20 /MP /Zc:rvalueCast /Zc:strictStrings /bigobj %(AdditionalOptions)</AdditionalOptions>
+      <Optimization>MaxSpeed</Optimization>
+      <AdditionalIncludeDirectories>src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>RTC;RTC_WINDOWS_FAMILY;RTC_WINDOWS_DESKTOP;_LIB;WIN32;_WINDOWS;WINDOWS;_UNICODE;UNICODE;NOMINMAX;_USE_MATH_DEFINES;WIN32_LEAN_AND_MEAN;WINVER=0x0A00;_WIN32_WINNT=0x0A00;NTDDI_VERSION=0x0A000000;CPPREST_FORCE_PPLX;_PPLTASK_ASYNC_LOGGING=0;_CRT_NONSTDC_NO_DEPRECATE;_CRT_SECURE_NO_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX20_DEPRECATION_WARNINGS;_SILENCE_ALL_MS_EXT_DEPRECATION_WARNINGS;RTC_X64;NDEBUG;HAVE_OT;HAVE_UCDN;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeader></PrecompiledHeader>
+      <AdditionalUsingDirectories>$(WindowsSDK_MetadataPath);$(AdditionalUsingDirectories)</AdditionalUsingDirectories>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ProgramDataBaseFileName>$(OutDir)harfbuzz.pdb</ProgramDataBaseFileName>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>RTC;RTC_WINDOWS_FAMILY;RTC_WINDOWS_DESKTOP;_LIB;WIN32;_WINDOWS;WINDOWS;_UNICODE;UNICODE;NOMINMAX;_USE_MATH_DEFINES;WIN32_LEAN_AND_MEAN;WINVER=0x0A00;_WIN32_WINNT=0x0A00;NTDDI_VERSION=0x0A000000;CPPREST_FORCE_PPLX;_PPLTASK_ASYNC_LOGGING=0;_CRT_NONSTDC_NO_DEPRECATE;_CRT_SECURE_NO_WARNINGS;_SILENCE_ALL_CXX17_DEPRECATION_WARNINGS;_SILENCE_ALL_CXX20_DEPRECATION_WARNINGS;_SILENCE_ALL_MS_EXT_DEPRECATION_WARNINGS;RTC_X64;NDEBUG;HAVE_OT;HAVE_UCDN;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Lib>
+      <OutputFile>$(OutDir)harfbuzz.lib</OutputFile>
+      <TargetMachine>MachineX64</TargetMachine>
+    </Lib>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation Condition="'$(GenerateDebugInformation)'!=''">$(GenerateDebugInformation)</GenerateDebugInformation>
+      <ProgramDatabaseFile>$(OutDir)harfbuzz_link.pdb</ProgramDatabaseFile>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="src\hb-aat-layout.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-aat-map.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-blob.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-buffer-serialize.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-buffer-verify.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-buffer.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-common.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-coretext.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-draw.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-face-builder.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-face.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-fallback-shape.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-font.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-map.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-number.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-ot-cff1-table.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-ot-cff2-table.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-ot-color.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-ot-face.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-ot-font.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-ot-layout.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-ot-map.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-ot-math.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-ot-meta.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-ot-metrics.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-ot-name.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-ot-shape-fallback.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-ot-shape-normalize.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-ot-shape.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-ot-shaper-arabic.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-ot-shaper-default.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-ot-shaper-hangul.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-ot-shaper-hebrew.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-ot-shaper-indic-table.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-ot-shaper-indic.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-ot-shaper-khmer.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-ot-shaper-myanmar.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-ot-shaper-syllabic.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-ot-shaper-thai.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-ot-shaper-use.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-ot-shaper-vowel-constraints.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-ot-tag.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-ot-var.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-outline.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-paint-bounded.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-paint-extents.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-paint.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-set.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-shape-plan.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-shape.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-shaper.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-static.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-style.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-ucd.cc">
+    </ClCompile>
+    <ClCompile Include="src\hb-unicode.cc">
+    </ClCompile>
+    <ClCompile Include="src\OT\Var\VARC\VARC.cc">
+    </ClCompile>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
